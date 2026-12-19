@@ -1,0 +1,22 @@
+[
+    {
+        "nombre":"TikTok",
+        "usuarios":672,
+        "logo": "https://www.freepnglogos.com/uploads/tik-tok-logo-png/tik-tok-how-use-tiktok-create-cool-videos-with-iphone-14.png"
+    },
+    {
+        "nombre":"Instagram",
+        "usuarios":548,
+        "logo": "https://www.freepnglogos.com/uploads/logo-ig-png/logo-ig-logo-instagram-ini-ada-varias-dan-transparan-33.png"
+    },
+    {
+        "nombre":"WhatsApp",
+        "usuarios":424,
+        "logo": "https://www.freepnglogos.com/uploads/whatsapp-icon-png-image-28.png"
+    },    
+    {
+        "nombre":"Snapchat",
+        "usuarios":330,
+        "logo": "https://www.freepnglogos.com/uploads/snapchat-logo-png-0.png"
+    }
+]
